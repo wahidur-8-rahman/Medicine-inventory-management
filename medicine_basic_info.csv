@@ -1,0 +1,201 @@
+medicine_id,name,composition,category
+MED001,Azithromycin,Azithromycin 500mg,Antibiotic
+MED002,Calpol,Paracetamol 500mg,Analgesic
+MED003,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED004,Montek LC,Montelukast + Levocetirizine,Antiallergic
+MED005,Allegra,Fexofenadine 120mg,Antihistamine
+MED006,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED007,Calpol,Paracetamol 500mg,Analgesic
+MED008,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED009,Losartan,Losartan 50mg,Antihypertensive
+MED010,Omeprazole,Omeprazole 20mg,Antacid
+MED011,Ecosprin,Aspirin 75mg,Antiplatelet
+MED012,Calpol,Paracetamol 500mg,Analgesic
+MED013,Omeprazole,Omeprazole 20mg,Antacid
+MED014,Azithromycin,Azithromycin 500mg,Antibiotic
+MED015,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED016,Metformin,Metformin 500mg,Antidiabetic
+MED017,Metformin,Metformin 500mg,Antidiabetic
+MED018,Diclofenac,Diclofenac 50mg,Pain Relief
+MED019,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED020,Metformin,Metformin 500mg,Antidiabetic
+MED021,Pantoprazole,Pantoprazole 40mg,Antacid
+MED022,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED023,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED024,Azithromycin,Azithromycin 500mg,Antibiotic
+MED025,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED026,Diclofenac,Diclofenac 50mg,Pain Relief
+MED027,Glycomet,Metformin 500mg,Antidiabetic
+MED028,Diclofenac,Diclofenac 50mg,Pain Relief
+MED029,Glycomet,Metformin 500mg,Antidiabetic
+MED030,Azithromycin,Azithromycin 500mg,Antibiotic
+MED031,Pantoprazole,Pantoprazole 40mg,Antacid
+MED032,Paracetamol,Paracetamol 500mg,Analgesic
+MED033,Calpol,Paracetamol 500mg,Analgesic
+MED034,Metformin,Metformin 500mg,Antidiabetic
+MED035,Azithromycin,Azithromycin 500mg,Antibiotic
+MED036,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED037,Losartan,Losartan 50mg,Antihypertensive
+MED038,Telma,Telmisartan 40mg,Antihypertensive
+MED039,Paracetamol,Paracetamol 500mg,Analgesic
+MED040,Calpol,Paracetamol 500mg,Analgesic
+MED041,Losartan,Losartan 50mg,Antihypertensive
+MED042,Omeprazole,Omeprazole 20mg,Antacid
+MED043,Calpol,Paracetamol 500mg,Analgesic
+MED044,Allegra,Fexofenadine 120mg,Antihistamine
+MED045,Losartan,Losartan 50mg,Antihypertensive
+MED046,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED047,Cetirizine,Cetirizine 10mg,Antihistamine
+MED048,Calpol,Paracetamol 500mg,Analgesic
+MED049,Dolo 650,Paracetamol 650mg,Analgesic
+MED050,Montek LC,Montelukast + Levocetirizine,Antiallergic
+MED051,Pantoprazole,Pantoprazole 40mg,Antacid
+MED052,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED053,Telma,Telmisartan 40mg,Antihypertensive
+MED054,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED055,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED056,Ecosprin,Aspirin 75mg,Antiplatelet
+MED057,Cetirizine,Cetirizine 10mg,Antihistamine
+MED058,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED059,Metformin,Metformin 500mg,Antidiabetic
+MED060,Metformin,Metformin 500mg,Antidiabetic
+MED061,Losartan,Losartan 50mg,Antihypertensive
+MED062,Omeprazole,Omeprazole 20mg,Antacid
+MED063,Dolo 650,Paracetamol 650mg,Analgesic
+MED064,Glycomet,Metformin 500mg,Antidiabetic
+MED065,Omeprazole,Omeprazole 20mg,Antacid
+MED066,Dolo 650,Paracetamol 650mg,Analgesic
+MED067,Telma,Telmisartan 40mg,Antihypertensive
+MED068,Ecosprin,Aspirin 75mg,Antiplatelet
+MED069,Calpol,Paracetamol 500mg,Analgesic
+MED070,Azithromycin,Azithromycin 500mg,Antibiotic
+MED071,Azithromycin,Azithromycin 500mg,Antibiotic
+MED072,Calpol,Paracetamol 500mg,Analgesic
+MED073,Metformin,Metformin 500mg,Antidiabetic
+MED074,Crocin,Paracetamol 500mg,Analgesic
+MED075,Pantoprazole,Pantoprazole 40mg,Antacid
+MED076,Calpol,Paracetamol 500mg,Analgesic
+MED077,Pantoprazole,Pantoprazole 40mg,Antacid
+MED078,Diclofenac,Diclofenac 50mg,Pain Relief
+MED079,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED080,Ecosprin,Aspirin 75mg,Antiplatelet
+MED081,Telma,Telmisartan 40mg,Antihypertensive
+MED082,Azithromycin,Azithromycin 500mg,Antibiotic
+MED083,Glycomet,Metformin 500mg,Antidiabetic
+MED084,Allegra,Fexofenadine 120mg,Antihistamine
+MED085,Ecosprin,Aspirin 75mg,Antiplatelet
+MED086,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED087,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED088,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED089,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED090,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED091,Calpol,Paracetamol 500mg,Analgesic
+MED092,Metformin,Metformin 500mg,Antidiabetic
+MED093,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED094,Azithromycin,Azithromycin 500mg,Antibiotic
+MED095,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED096,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED097,Crocin,Paracetamol 500mg,Analgesic
+MED098,Allegra,Fexofenadine 120mg,Antihistamine
+MED099,Paracetamol,Paracetamol 500mg,Analgesic
+MED100,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED101,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED102,Paracetamol,Paracetamol 500mg,Analgesic
+MED103,Glycomet,Metformin 500mg,Antidiabetic
+MED104,Losartan,Losartan 50mg,Antihypertensive
+MED105,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED106,Allegra,Fexofenadine 120mg,Antihistamine
+MED107,Metformin,Metformin 500mg,Antidiabetic
+MED108,Ecosprin,Aspirin 75mg,Antiplatelet
+MED109,Pantoprazole,Pantoprazole 40mg,Antacid
+MED110,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED111,Metformin,Metformin 500mg,Antidiabetic
+MED112,Cetirizine,Cetirizine 10mg,Antihistamine
+MED113,Montek LC,Montelukast + Levocetirizine,Antiallergic
+MED114,Dolo 650,Paracetamol 650mg,Analgesic
+MED115,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED116,Cetirizine,Cetirizine 10mg,Antihistamine
+MED117,Calpol,Paracetamol 500mg,Analgesic
+MED118,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED119,Pantoprazole,Pantoprazole 40mg,Antacid
+MED120,Ecosprin,Aspirin 75mg,Antiplatelet
+MED121,Paracetamol,Paracetamol 500mg,Analgesic
+MED122,Dolo 650,Paracetamol 650mg,Analgesic
+MED123,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED124,Paracetamol,Paracetamol 500mg,Analgesic
+MED125,Telma,Telmisartan 40mg,Antihypertensive
+MED126,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED127,Glycomet,Metformin 500mg,Antidiabetic
+MED128,Montek LC,Montelukast + Levocetirizine,Antiallergic
+MED129,Losartan,Losartan 50mg,Antihypertensive
+MED130,Calpol,Paracetamol 500mg,Analgesic
+MED131,Calpol,Paracetamol 500mg,Analgesic
+MED132,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED133,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED134,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED135,Ciprofloxacin,Ciprofloxacin 500mg,Antibiotic
+MED136,Crocin,Paracetamol 500mg,Analgesic
+MED137,Azithromycin,Azithromycin 500mg,Antibiotic
+MED138,Metformin,Metformin 500mg,Antidiabetic
+MED139,Pantoprazole,Pantoprazole 40mg,Antacid
+MED140,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED141,Calpol,Paracetamol 500mg,Analgesic
+MED142,Metformin,Metformin 500mg,Antidiabetic
+MED143,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED144,Ecosprin,Aspirin 75mg,Antiplatelet
+MED145,Glycomet,Metformin 500mg,Antidiabetic
+MED146,Telma,Telmisartan 40mg,Antihypertensive
+MED147,Diclofenac,Diclofenac 50mg,Pain Relief
+MED148,Omeprazole,Omeprazole 20mg,Antacid
+MED149,Metformin,Metformin 500mg,Antidiabetic
+MED150,Paracetamol,Paracetamol 500mg,Analgesic
+MED151,Glycomet,Metformin 500mg,Antidiabetic
+MED152,Losartan,Losartan 50mg,Antihypertensive
+MED153,Metformin,Metformin 500mg,Antidiabetic
+MED154,Omeprazole,Omeprazole 20mg,Antacid
+MED155,Crocin,Paracetamol 500mg,Analgesic
+MED156,Ecosprin,Aspirin 75mg,Antiplatelet
+MED157,Paracetamol,Paracetamol 500mg,Analgesic
+MED158,Omeprazole,Omeprazole 20mg,Antacid
+MED159,Ecosprin,Aspirin 75mg,Antiplatelet
+MED160,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED161,Azithromycin,Azithromycin 500mg,Antibiotic
+MED162,Ecosprin,Aspirin 75mg,Antiplatelet
+MED163,Omeprazole,Omeprazole 20mg,Antacid
+MED164,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED165,Amoxicillin,Amoxicillin 250mg,Antibiotic
+MED166,Crocin,Paracetamol 500mg,Analgesic
+MED167,Ecosprin,Aspirin 75mg,Antiplatelet
+MED168,Montek LC,Montelukast + Levocetirizine,Antiallergic
+MED169,Losartan,Losartan 50mg,Antihypertensive
+MED170,Azithromycin,Azithromycin 500mg,Antibiotic
+MED171,Glycomet,Metformin 500mg,Antidiabetic
+MED172,Losartan,Losartan 50mg,Antihypertensive
+MED173,Crocin,Paracetamol 500mg,Analgesic
+MED174,Calpol,Paracetamol 500mg,Analgesic
+MED175,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED176,Losartan,Losartan 50mg,Antihypertensive
+MED177,Cetirizine,Cetirizine 10mg,Antihistamine
+MED178,Dolo 650,Paracetamol 650mg,Analgesic
+MED179,Metformin,Metformin 500mg,Antidiabetic
+MED180,Omeprazole,Omeprazole 20mg,Antacid
+MED181,Metformin,Metformin 500mg,Antidiabetic
+MED182,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED183,Augmentin,Amoxicillin + Clavulanic Acid,Antibiotic
+MED184,Omeprazole,Omeprazole 20mg,Antacid
+MED185,Montek LC,Montelukast + Levocetirizine,Antiallergic
+MED186,Omeprazole,Omeprazole 20mg,Antacid
+MED187,Pantoprazole,Pantoprazole 40mg,Antacid
+MED188,Calpol,Paracetamol 500mg,Analgesic
+MED189,Dolo 650,Paracetamol 650mg,Analgesic
+MED190,Pantoprazole,Pantoprazole 40mg,Antacid
+MED191,Omeprazole,Omeprazole 20mg,Antacid
+MED192,Losartan,Losartan 50mg,Antihypertensive
+MED193,Calpol,Paracetamol 500mg,Analgesic
+MED194,Dolo 650,Paracetamol 650mg,Analgesic
+MED195,Ecosprin,Aspirin 75mg,Antiplatelet
+MED196,Allegra,Fexofenadine 120mg,Antihistamine
+MED197,Pantoprazole,Pantoprazole 40mg,Antacid
+MED198,Calpol,Paracetamol 500mg,Analgesic
+MED199,Atorvastatin,Atorvastatin 10mg,Lipid Lowering
+MED200,Telma,Telmisartan 40mg,Antihypertensive

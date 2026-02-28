@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Inventory</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+    <style>
+        body {
+            padding: 20px;
+            /*background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);*/
+            background: linear-gradient(90deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 100%, rgba(255, 255, 255, 1) 93%);
+            min-height: 100vh;
+        }
+
+        .logo-container {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        /*logo*/
+        .logo-container img {
+            height: 120px;
+            width: auto;
+            filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.1));
+        }
+
+        h2 {
+            color: #333;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-control, .form-select {
+            border-radius: 10px;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        }
+
+        .btn {
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-warning {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+        }
+
+        .btn-warning:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(240, 147, 251, 0.4);
+        }
+
+        .btn-danger:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(220, 53, 69, 0.4);
+        }
+
+        .btn-success {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            border: none;
+        }
+
+        .btn-success:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(17, 153, 142, 0.4);
+        }
+
+        .table {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .table-dark {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .table-dark th {
+            border: none;
+        }
+
+        .table tbody tr {
+            transition: all 0.2s ease;
+        }
+
+        .table tbody tr:hover {
+            background-color: rgba(102, 126, 234, 0.1);
+            transform: scale(1.01);
+        }
+
+        tr.selected {
+            background-color: #d4edda;
+        }
+
+        .pagination {
+            margin-top: 20px;
+        }
+
+        .pagination .page-link {
+            border-radius: 8px;
+            margin: 0 3px;
+            /*border: 2px solid #667eea;*/
+            border: 2px solid #07777a;
+            /*color: #667eea;*/
+            color: #07777a; /*for all*/
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .pagination .page-link:hover {
+            /*background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);*/
+            background: linear-gradient(90deg,rgba(41, 191, 194, 1) 0%, rgba(7, 119, 122, 1) 53%, rgba(12, 29, 33, 1) 100%);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .pagination .page-item.active .page-link {
+            /*background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);*/
+            background: linear-gradient(90deg,rgba(41, 191, 194, 1) 0%, rgba(7, 119, 122, 1) 53%, rgba(12, 29, 33, 1) 100%);
+            border-color: #07777a;
+            color: white;
+            /*border-color: red;*/
+        }
+
+        .pagination .page-item.disabled .page-link {
+            border-color: #e0e0e0;
+            /*border-color: yellow;*/
+            color: #999;
+        }
+
+        .pagination-info {
+            color: white;
+            font-weight: 600;
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <a href="/show"><img src="{{ url_for('static', filename='logo.svg') }}" alt="Medicine Inventory Logo"></a>
+    </div>
+
+    <!-- 🔎 Filter/Search Section -->
+    <form method="get" action="/show" class="mb-4" id="filterForm">
+        <div class="row g-2">
+            <div class="col-md-3">
+                <input type="text" name="search" class="form-control" placeholder="Search medicine..." value="{{ search }}">
+            </div>
+            <div class="col-md-3">
+                <select name="composition" class="form-select">
+                    <option value="">Filter by Composition</option>
+                    {% for comp in compositions %}
+                        <option value="{{ comp }}">{{ comp }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-3">
+                <select name="category" class="form-select">
+                    <option value="">Filter by Category</option>
+                    {% for cat in categories %}
+                        <option value="{{ cat }}">{{ cat }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-2">
+                <input type="number" name="unit_price" step="0.01" class="form-control" placeholder="Max Price">
+            </div>
+            <div class="col-md-1">
+                <button type="submit" class="btn btn-dark">Apply</button>
+            </div>
+        </div>
+        <input type="hidden" name="page" value="1">
+    </form>
+    <!-- 🛒 Cart Button -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <a href="/billing" class="btn btn-outline-success">Go to Cart / Checkout</a>
+
+         <a href="/add_medicine" class="btn btn-outline-success">New Batch</a>
+         <a href="/expired_items" class="btn btn-outline-success">Expired</a>
+
+        <a href="/clear_cart" class="btn btn-outline-danger"> Clear Cart</a>
+    </div>
+    <!-- 📋 Medicine Table -->
+    <table class="table table-bordered table-striped text-center align-middle">
+        <thead class="table-dark">
+            <tr>
+                {% for col in table[0].keys() %}
+                    <th>{{ col }}</th>
+                {% endfor %}
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in table %}
+                <tr>
+                    {% for val in row.values() %}
+                        <td>{{ val }}</td>
+                    {% endfor %}
+                    <td>
+                        <a href="/add_to_cart/{{ row['medicine_id'] }}" class="btn btn-success btn-sm" onclick="showToast(event)">Add to Cart</a>
+                    </td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <!-- Pagination Controls -->
+    <nav aria-label="Page navigation">
+        <ul class="pagination justify-content-center">
+            <!-- Previous Button -->
+            <li class="page-item {% if page <= 1 %}disabled{% endif %}">
+                <a class="page-link" href="{{ url_for('show_inventory', page=page-1, search=search, composition=request.args.get('composition', ''), category=request.args.get('category', ''), unit_price=request.args.get('unit_price', '')) }}">Previous</a>
+            </li>
+
+            <!-- Page Numbers -->
+            {% set start_page = [1, page - 2]|max %}
+            {% set end_page = [total_pages, page + 2]|min %}
+
+            {% if start_page > 1 %}
+                <li class="page-item">
+                    <a class="page-link" href="{{ url_for('show_inventory', page=1, search=search, composition=request.args.get('composition', ''), category=request.args.get('category', ''), unit_price=request.args.get('unit_price', '')) }}">1</a>
+                </li>
+                {% if start_page > 2 %}
+                    <li class="page-item disabled"><span class="page-link">...</span></li>
+                {% endif %}
+            {% endif %}
+
+            {% for p in range(start_page, end_page + 1) %}
+                <li class="page-item {% if p == page %}active{% endif %}">
+                    <a class="page-link" href="{{ url_for('show_inventory', page=p, search=search, composition=request.args.get('composition', ''), category=request.args.get('category', ''), unit_price=request.args.get('unit_price', '')) }}">{{ p }}</a>
+                </li>
+            {% endfor %}
+
+            {% if end_page < total_pages %}
+                {% if end_page < total_pages - 1 %}
+                    <li class="page-item disabled"><span class="page-link">...</span></li>
+                {% endif %}
+                <li class="page-item">
+                    <a class="page-link" href="{{ url_for('show_inventory', page=total_pages, search=search, composition=request.args.get('composition', ''), category=request.args.get('category', ''), unit_price=request.args.get('unit_price', '')) }}">{{ total_pages }}</a>
+                </li>
+            {% endif %}
+
+            <!-- Next Button -->
+            <li class="page-item {% if page >= total_pages %}disabled{% endif %}">
+                <a class="page-link" href="{{ url_for('show_inventory', page=page+1, search=search, composition=request.args.get('composition', ''), category=request.args.get('category', ''), unit_price=request.args.get('unit_price', '')) }}">Next</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Pagination Info -->
+    <div class="pagination-info">
+        Showing {{ ((page - 1) * 20) + 1 }} to {{ [page * 20, total_records]|min }} of {{ total_records }} records
+    </div>
+
+    <script>
+        // Show toast notification after page loads if item was added
+        window.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (document.referrer.includes('/add_to_cart/')) {
+                showToast();
+            }
+        });
+
+        function showToast() {
+            const toastElement = document.getElementById('cartToast');
+            toastElement.style.display = 'block';
+            toastElement.classList.add('show');
+
+            setTimeout(function() {
+                toastElement.classList.remove('show');
+                setTimeout(function() {
+                    toastElement.style.display = 'none';
+                }, 300);
+            }, 2000);
+        }
+
+        // Reset to page 1 when applying new filters
+        document.getElementById('filterForm').addEventListener('submit', function() {
+            document.querySelector('input[name="page"]').value = '1';
+        });
+    </script>
+</body>
+</html>
